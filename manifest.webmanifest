@@ -1,0 +1,17 @@
+{
+  "name": "Project Beast",
+  "short_name": "Beast",
+  "description": "Il tuo personal trainer: piano settimanale, schede, timer, progressi.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141518",
+  "theme_color": "#ff5a1f",
+  "lang": "it",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
